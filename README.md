@@ -1,6 +1,6 @@
 # Neural Decoding of EEG Signals with Machine Learning
 
-<img src="" />
+<img src="images/eeg_data.jpeg" width=1000/>
 
 A brain-computer interface (BCI) project from 42 school. From EEG recordings of a
 person who performs or imagines a movement, the program predicts which movement it
